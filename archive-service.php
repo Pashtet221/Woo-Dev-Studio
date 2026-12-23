@@ -42,6 +42,7 @@ if ($additional_services) {
     $service_groups[] = [
         'id' => 'specialist-services',
         'label' => __('Specialist services', 'woo-dev-studio'),
+        'icon' => '◇',
         'services' => $specialist_services,
     ];
 }
@@ -56,7 +57,7 @@ if ($additional_services) {
         </div>
     </section>
 
-    <?php get_template_part('template-parts/services/paths'); ?>
+    <?php get_template_part('template-parts/services/paths', null, ['show_icons' => true]); ?>
 
     <section class="section service-catalog" aria-labelledby="services-heading">
         <div class="container">
@@ -70,7 +71,10 @@ if ($additional_services) {
             ?>
                 <section class="service-catalog__group" aria-labelledby="<?php echo esc_attr($group_id); ?>">
                     <header class="service-catalog__group-heading">
-                        <p id="<?php echo esc_attr($group_id); ?>"><?php echo esc_html($group['label']); ?></p>
+                        <p id="<?php echo esc_attr($group_id); ?>">
+                            <span class="service-icon" aria-hidden="true"><?php echo esc_html($group['icon']); ?></span>
+                            <?php echo esc_html($group['label']); ?>
+                        </p>
                         <?php if (!empty($group['description'])) : ?><span><?php echo esc_html($group['description']); ?></span><?php endif; ?>
                     </header>
                     <div class="service-catalog__list">

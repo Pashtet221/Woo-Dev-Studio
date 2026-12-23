@@ -3,7 +3,7 @@ Theme Name: Woo Dev Studio
 Theme URI: https://woodevstudio.com/
 Author: Woo Dev Studio
 Description: Custom theme for the Woo Dev Studio website.
-Version: 0.11.5
+Version: 0.11.6
 Text Domain: woo-dev-studio
 */
 
@@ -198,3 +198,10 @@ html.motion-ready .motion-reveal.is-revealed{opacity:1;transform:translate3d(0,0
 .project-enquiry__note{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px}
 .project-enquiry__note .contact-icon{width:36px;height:36px}
 .project-enquiry__form{min-width:0;padding:clamp(16px,2.4vw,36px);border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.32)}
+
+/* Services catalog icons */
+.service-icon{display:inline-grid;flex:none;place-items:center;width:34px;height:34px;border:1px solid currentColor;border-radius:50%;font-size:19px;font-weight:600;line-height:1;letter-spacing:normal}
+.services-archive .service-paths .text-link{align-items:center}
+.service-catalog__group-heading p{display:grid;justify-items:start;gap:8px}
+.service-catalog__group-heading .service-icon{color:inherit}
+@media(max-width:640px){.service-catalog__group-heading p{display:flex;align-items:center}}

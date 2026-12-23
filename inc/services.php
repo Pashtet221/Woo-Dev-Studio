@@ -71,6 +71,7 @@ function wpds_service_catalog(): array
     return [
         [
             'label' => __('Build', 'woo-dev-studio'),
+            'icon' => '⊞',
             'description' => __('Commerce platforms and custom WordPress products engineered from the ground up.', 'woo-dev-studio'),
             'services' => [
                 ['number' => '01', 'title' => __('WooCommerce Development', 'woo-dev-studio'), 'slug' => 'woocommerce-development', 'featured' => true, 'summary' => __('Custom WooCommerce stores—from storefront and product architecture to checkout, accounts, integrations and complex commerce logic.', 'woo-dev-studio'), 'capabilities' => [__('Custom storefronts', 'woo-dev-studio'), __('Checkout systems', 'woo-dev-studio'), __('Commerce logic', 'woo-dev-studio')]],
@@ -80,6 +81,7 @@ function wpds_service_catalog(): array
         ],
         [
             'label' => __('Extend', 'woo-dev-studio'),
+            'icon' => '⇄',
             'description' => __('Connect, migrate and evolve an existing commerce ecosystem.', 'woo-dev-studio'),
             'services' => [
                 ['number' => '04', 'title' => __('WooCommerce Integrations', 'woo-dev-studio'), 'slug' => 'woocommerce-integrations', 'summary' => __('Reliable connections between WooCommerce and payment, shipping, CRM, ERP, marketplace, analytics and other external systems.', 'woo-dev-studio'), 'capabilities' => [__('REST APIs & webhooks', 'woo-dev-studio'), __('CRM & ERP', 'woo-dev-studio'), __('Payments & shipping', 'woo-dev-studio')]],
@@ -89,6 +91,7 @@ function wpds_service_catalog(): array
         ],
         [
             'label' => __('Improve', 'woo-dev-studio'),
+            'icon' => '↗',
             'description' => __('Keep established stores fast, stable and ready for their next stage of growth.', 'woo-dev-studio'),
             'services' => [
                 ['number' => '07', 'title' => __('WooCommerce Performance Optimization', 'woo-dev-studio'), 'slug' => 'woocommerce-performance-optimization', 'summary' => __('Deep performance work across Core Web Vitals, database queries, AJAX, cron, Action Scheduler, caching, frontend assets and checkout.', 'woo-dev-studio'), 'capabilities' => [__('Core Web Vitals', 'woo-dev-studio'), __('Database & background jobs', 'woo-dev-studio'), __('Checkout performance', 'woo-dev-studio')]],
