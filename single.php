@@ -40,7 +40,13 @@ while (have_posts()) : the_post();
             <div class="container article-layout">
                 <aside class="article-aside" aria-label="<?php esc_attr_e('Article information', 'woo-dev-studio'); ?>">
                     <span><?php esc_html_e('Filed under', 'woo-dev-studio'); ?></span>
-                    <strong><?php echo esc_html(wpds_post_category_label()); ?></strong>
+                    <strong>
+                        <?php if ($categories) : ?>
+                            <a href="<?php echo esc_url(get_category_link($categories[0])); ?>"><?php echo esc_html($categories[0]->name); ?></a>
+                        <?php else : ?>
+                            <?php esc_html_e('Insights', 'woo-dev-studio'); ?>
+                        <?php endif; ?>
+                    </strong>
                     <a href="<?php echo esc_url($archive_url); ?>"><?php esc_html_e('Back to insights', 'woo-dev-studio'); ?> ↗</a>
                 </aside>
                 <div class="article-content"><?php the_content(); ?></div>

@@ -115,3 +115,14 @@ add_action('init', static function (): void {
     flush_rewrite_rules(false);
     update_option('wpds_plugin_routes_version', '1', false);
 }, 100);
+
+
+// Let Rank Math generate and paginate the catalogue sitemap with its normal indexability checks.
+function wpds_enable_plugin_sitemap($settings): array
+{
+    $settings = is_array($settings) ? $settings : [];
+    $settings['pt_plugin_sitemap'] = 'on';
+    return $settings;
+}
+add_filter('option_rank-math-options-sitemap', 'wpds_enable_plugin_sitemap');
+add_filter('default_option_rank-math-options-sitemap', 'wpds_enable_plugin_sitemap');

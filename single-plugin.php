@@ -24,6 +24,11 @@ while (have_posts()) : the_post();
                     <?php foreach (['studio_plugin_download_url' => __('Download / purchase', 'woo-dev-studio'), 'studio_plugin_documentation_url' => __('Documentation', 'woo-dev-studio'), 'studio_plugin_support_url' => __('Support', 'woo-dev-studio')] as $name => $label) :
                         $url = get_post_meta($post_id, $name, true);
                         if (!is_string($url) || $url === '') { continue; }
+                        $enquiry_slug = wpds_legacy_plugin_enquiry_slug($url);
+                        if ($enquiry_slug !== null) {
+                            $url = wpds_contact_enquiry_url($enquiry_slug) . '#contact-form';
+                            $label = __('Ask about this plugin', 'woo-dev-studio');
+                        }
                         ?><p><a href="<?php echo esc_url($url); ?>"><?php echo esc_html($label); ?> ↗</a></p>
                     <?php endforeach; ?>
                 </aside>

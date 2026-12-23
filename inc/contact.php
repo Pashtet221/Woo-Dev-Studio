@@ -10,11 +10,58 @@ if (!defined('ABSPATH')) {
 }
 
 /**
+ * Read the old enquiry parameter only on the site's contact route.
+ */
+function wpds_legacy_plugin_enquiry_slug(string $url): ?string
+{
+    $parts = wp_parse_url($url);
+    $contact = wp_parse_url(home_url('/contact/'));
+    if (
+        !$parts
+        || untrailingslashit($parts['path'] ?? '') !== untrailingslashit($contact['path'])
+        || (isset($parts['host']) && strcasecmp($parts['host'], $contact['host']) !== 0)
+    ) {
+        return null;
+    }
+
+    parse_str($parts['query'] ?? '', $query);
+    return isset($query['plugin']) && is_string($query['plugin']) ? sanitize_title($query['plugin']) : null;
+}
+
+function wpds_plugin_enquiry(string $slug): ?WP_Post
+{
+    $plugin = $slug !== '' ? get_page_by_path($slug, OBJECT, ['plugin']) : null;
+    return $plugin && $plugin->post_status === 'publish' && $plugin->post_password === '' ? $plugin : null;
+}
+
+function wpds_contact_enquiry_url(string $slug): string
+{
+    $url = home_url('/contact/');
+    return $slug !== '' ? add_query_arg('studio_plugin', $slug, $url) : $url;
+}
+
+add_action('template_redirect', static function (): void {
+    if (!in_array($_SERVER['REQUEST_METHOD'] ?? '', ['GET', 'HEAD'], true)) {
+        return;
+    }
+
+    // The old parameter is a public CPT query var. Inspect the path before relying on WordPress conditionals.
+    $slug = wpds_legacy_plugin_enquiry_slug(wp_unslash($_SERVER['REQUEST_URI'] ?? ''));
+    if ($slug !== null && wp_safe_redirect(wpds_contact_enquiry_url($slug) . '#contact-form', 301)) {
+        exit;
+    }
+}, 1);
+
+/**
  * Process the public contact form and send it to the studio inbox.
  */
 function woo_dev_studio_handle_contact_form(): void
 {
-    $redirect = home_url('/contact/');
+    $plugin_slug = isset($_POST['studio_plugin']) && is_string($_POST['studio_plugin'])
+        ? sanitize_title(wp_unslash($_POST['studio_plugin']))
+        : '';
+    $plugin = wpds_plugin_enquiry($plugin_slug);
+    $redirect = wpds_contact_enquiry_url($plugin ? $plugin->post_name : '');
 
     if (
         !isset($_POST['woo_dev_studio_contact_nonce'])
@@ -82,6 +129,7 @@ function woo_dev_studio_handle_contact_form(): void
         'Website: ' . ($website ?: '—'),
         'Project type: ' . ($project_type ?: '—'),
         'Budget: ' . ($budget ?: '—'),
+        ...($plugin ? ['Studio plugin: ' . wp_strip_all_tags(get_the_title($plugin))] : []),
         '',
         'Project details:',
         $message,
