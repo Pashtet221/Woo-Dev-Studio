@@ -3,7 +3,7 @@ Theme Name: Woo Dev Studio
 Theme URI: https://woodevstudio.com/
 Author: Woo Dev Studio
 Description: Custom theme for the Woo Dev Studio website.
-Version: 0.11.2
+Version: 0.11.3
 Text Domain: woo-dev-studio
 */
 
@@ -156,3 +156,19 @@ html.motion-ready .motion-reveal.is-revealed{opacity:1;transform:translate3d(0,0
 .studio-plugin-single .article-content .wp-block-embed__wrapper{aspect-ratio:16/9}
 .studio-plugin-single .article-content .wp-block-embed__wrapper iframe{width:100%;height:100%}
 .studio-plugin-single .article-aside dd{margin:5px 0 20px;overflow-wrap:anywhere}
+
+.service-paths{padding-block:clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
+.service-paths h2{margin:0 0 22px;font-size:clamp(24px,3vw,40px);line-height:1.15;letter-spacing:-.04em}
+.service-paths ul,.service-breadcrumbs ol{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0;padding:0;list-style:none}
+.service-paths .text-link{gap:12px}
+.service-breadcrumbs{position:relative;z-index:1;margin-bottom:24px;color:rgba(255,255,255,.82);font-size:13px}
+.service-breadcrumbs ol{gap:6px 12px}
+.service-breadcrumbs a{text-decoration:underline;text-underline-offset:.2em}
+.service-breadcrumbs li+li::before{content:"/";margin-inline-end:12px}
+.service-catalog__item .service-catalog__specialties{margin-top:16px;letter-spacing:normal;text-transform:none;font-size:13px}
+.service-catalog__specialties a{position:relative;z-index:1;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.case-briefs{margin-bottom:48px}
+.case-briefs__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.case-briefs__grid article{border:1px solid rgba(255,255,255,.25);padding:24px}
+.case-briefs__grid h3{margin-top:0}
+.case-briefs__grid p{color:rgba(255,255,255,.82)}

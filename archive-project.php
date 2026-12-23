@@ -10,6 +10,9 @@ get_header();
                 <div><p class="eyebrow"><span></span> <?php esc_html_e('Our work', 'woo-dev-studio'); ?></p><h1><?php esc_html_e('Projects built to', 'woo-dev-studio'); ?><br><em><?php esc_html_e('make an impact.', 'woo-dev-studio'); ?></em></h1></div>
                 <p class="projects-archive__intro"><?php esc_html_e('Custom WordPress and WooCommerce platforms designed for ambitious businesses.', 'woo-dev-studio'); ?></p>
             </div>
+            <?php if (!is_paged()) : ?>
+                <?php get_template_part('template-parts/project/case-briefs'); ?>
+            <?php endif; ?>
             <?php if (have_posts()) : ?>
                 <div class="work__grid">
                     <?php while (have_posts()) : the_post(); get_template_part('template-parts/components/project-card'); endwhile; ?>

@@ -63,6 +63,34 @@ function wpds_contact_scope_service($value): ?WP_Post
     return $service && $service->post_status === 'publish' && $service->post_password === '' ? $service : null;
 }
 
+/** First-pass review prompts for visitors who arrive with a specific problem. */
+function wpds_scope_review_details(string $slug): array
+{
+    $reviews = [
+        'woocommerce-development' => [
+            __('Architecture scope review', 'woo-dev-studio'),
+            __('Share the store URL or brief and one requirement around your catalog, checkout, or operations. The first reply identifies the main technical dependency and what we’d review next.', 'woo-dev-studio'),
+        ],
+        'woocommerce-checkout-plugin-development' => [
+            __('Checkout scope review', 'woo-dev-studio'),
+            __('Send one example cart, the rule buyers should see, and whether you use Checkout Blocks or the classic checkout. The first reply outlines the compatibility check and the purchase paths to test.', 'woo-dev-studio'),
+        ],
+        'woocommerce-migration' => [
+            __('Migration scope review', 'woo-dev-studio'),
+            __('Send your source platform and the records or URLs you need to preserve. The first reply identifies the export sample and cutover questions needed for a migration plan.', 'woo-dev-studio'),
+        ],
+        'woocommerce-performance-optimization' => [
+            __('Performance scope review', 'woo-dev-studio'),
+            __('Send one slow URL or admin action and say when it becomes a problem. The first reply identifies where we’d start measuring and any access we’d need.', 'woo-dev-studio'),
+        ],
+    ];
+
+    return $reviews[$slug] ?? [
+        __('Technical scope review', 'woo-dev-studio'),
+        __('Share a URL and one concrete example of what you want to change. The first reply suggests what to review and what information we’ll need.', 'woo-dev-studio'),
+    ];
+}
+
 /**
  * Process the public contact form and send it to the studio inbox.
  */
@@ -102,6 +130,14 @@ function woo_dev_studio_handle_contact_form(): void
     $budget       = isset($_POST['contact_budget']) ? sanitize_text_field(wp_unslash($_POST['contact_budget'])) : '';
     $message      = isset($_POST['contact_message']) ? sanitize_textarea_field(wp_unslash($_POST['contact_message'])) : '';
     $consent      = isset($_POST['contact_consent']);
+
+    $context = [];
+    foreach (['contact_stack' => 'Current stack', 'contact_volume' => 'Approximate volume', 'contact_deadline' => 'Target date'] as $field => $label) {
+        $value = isset($_POST[$field]) && is_string($_POST[$field]) ? sanitize_text_field(wp_unslash($_POST[$field])) : '';
+        if ($value !== '') {
+            $context[] = $label . ': ' . wp_html_excerpt($value, 180);
+        }
+    }
 
     if ($name === '' || !is_email($email) || $message === '' || !$consent) {
         wp_safe_redirect(add_query_arg('contact_status', 'invalid', $redirect) . '#contact-form');
@@ -144,6 +180,7 @@ function woo_dev_studio_handle_contact_form(): void
         'Website: ' . ($website ?: '—'),
         'Project type: ' . ($project_type ?: '—'),
         'Budget: ' . ($budget ?: '—'),
+        ...$context,
         ...($plugin ? ['Studio plugin: ' . wp_strip_all_tags(get_the_title($plugin))] : []),
         ...($scope ? ['Technical scope review: ' . wp_strip_all_tags(get_the_title($scope))] : []),
         '',

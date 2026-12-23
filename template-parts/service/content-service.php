@@ -13,17 +13,19 @@ $projects = array_filter(array_map('absint', (array) $field('service_related_pro
 $faqs = $field('service_faqs', []);
 $slug = get_post_field('post_name');
 $resources = wpds_service_resources($slug);
+[$review_title] = wpds_scope_review_details($slug);
 $scope_url = add_query_arg('scope_review', $slug, home_url('/contact/')) . '#contact-form';
 $has_overview = $field('service_problem_copy') || $field('service_approach_copy') || trim((string) get_the_content());
 ?>
 <main id="main" class="site-main service-single">
     <section class="service-hero">
         <div class="container service-hero__inner">
+            <?php get_template_part('template-parts/services/breadcrumbs'); ?>
             <p class="eyebrow"><span></span> <?php echo esc_html($field('service_eyebrow', __('Our services', 'woo-dev-studio'))); ?></p>
             <h1><?php the_title(); ?></h1>
             <?php if ($lead || $intro) : ?><div class="service-hero__copy"><?php if ($lead) : ?><p class="service-hero__lead"><?php echo esc_html($lead); ?></p><?php endif; ?><?php if ($intro) : ?><p><?php echo esc_html($intro); ?></p><?php endif; ?></div><?php endif; ?>
             <a class="button" href="<?php echo esc_url($primary_cta_url); ?>"><?php echo esc_html($primary_cta_label); ?> <span aria-hidden="true">↗</span></a>
-            <p><a class="text-link" href="<?php echo esc_url($scope_url); ?>"><?php esc_html_e('Request a technical scope review', 'woo-dev-studio'); ?></a></p>
+            <p><a class="text-link" href="<?php echo esc_url($scope_url); ?>"><?php echo esc_html(sprintf(__('Start your %s', 'woo-dev-studio'), strtolower($review_title))); ?></a></p>
         </div>
     </section>
 

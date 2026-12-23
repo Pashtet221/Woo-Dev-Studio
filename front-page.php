@@ -13,6 +13,7 @@ get_header();
 ?>
 <main id="main" class="site-main">
     <?php get_template_part('template-parts/home/hero'); ?>
+    <?php get_template_part('template-parts/services/paths'); ?>
     <?php get_template_part('template-parts/home/services'); ?>
     <?php get_template_part('template-parts/home/about'); ?>
     <?php get_template_part('template-parts/home/work'); ?>

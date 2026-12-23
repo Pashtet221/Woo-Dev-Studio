@@ -64,6 +64,20 @@ get_header();
         </div>
     </section>
 
+    <section class="about-capabilities section" aria-labelledby="about-engagement-title">
+        <div class="container about-capabilities__grid">
+            <div>
+                <p class="eyebrow"><span></span> Before work starts</p>
+                <h2 id="about-engagement-title">Agree how we’ll work together.</h2>
+            </div>
+            <div class="about-capabilities__list">
+                <article><h3>Calls and working hours</h3><p>I’m based in Europe and work with clients in other time zones. Share your time zone and preferred meeting windows so we can agree a practical overlap.</p></article>
+                <article><h3>Repository access and handover</h3><p>We agree where the code lives, who has access, and what source code and documentation are included at handover. We clarify ownership and any third-party license terms in the project agreement.</p></article>
+                <article><h3>Confidentiality and contract details</h3><p>If your project needs an NDA or specific contracting requirements, raise them before sharing confidential materials. We review them during scoping.</p></article>
+            </div>
+        </div>
+    </section>
+
     <section class="about-note section" aria-labelledby="about-note-title">
         <div class="container about-note__inner">
             <p class="eyebrow"><span></span> A practical partnership</p>

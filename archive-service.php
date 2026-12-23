@@ -15,7 +15,14 @@ foreach (get_posts([
     $published_services[$service_post->post_name] = $service_post->ID;
 }
 
+$specialties = [];
 $additional_services = $published_services;
+foreach (wpds_service_hubs() as $specialty => $hub) {
+    if (isset($published_services[$specialty], $published_services[$hub])) {
+        $specialties[$hub][] = $published_services[$specialty];
+        unset($additional_services[$specialty]);
+    }
+}
 $service_count = 0;
 foreach ($service_groups as $group) {
     $service_count += count($group['services']);
@@ -42,11 +49,14 @@ if ($additional_services) {
 <main id="main" class="site-main services-archive">
     <section class="catalog-hero">
         <div class="container catalog-hero__inner">
+            <?php get_template_part('template-parts/services/breadcrumbs'); ?>
             <p class="eyebrow"><span></span> <?php esc_html_e('WooCommerce engineering studio', 'woo-dev-studio'); ?></p>
             <h1><?php esc_html_e('Specialist development for', 'woo-dev-studio'); ?><br><em><?php esc_html_e('ambitious stores.', 'woo-dev-studio'); ?></em></h1>
             <p class="catalog-hero__intro"><?php esc_html_e('We build, extend and improve custom WooCommerce systems—with the focused engineering expertise complex commerce projects demand.', 'woo-dev-studio'); ?></p>
         </div>
     </section>
+
+    <?php get_template_part('template-parts/services/paths'); ?>
 
     <section class="section service-catalog" aria-labelledby="services-heading">
         <div class="container">
@@ -81,6 +91,13 @@ if ($additional_services) {
                                     </h3>
                                     <p><?php echo esc_html($summary); ?></p>
                                     <?php if (!empty($service['capabilities'])) : ?><ul><?php foreach ($service['capabilities'] as $capability) : ?><li><?php echo esc_html($capability); ?></li><?php endforeach; ?></ul><?php endif; ?>
+                                    <?php if (!empty($specialties[$service['slug']])) : ?>
+                                        <ul class="service-catalog__specialties" aria-label="<?php esc_attr_e('Specialist services', 'woo-dev-studio'); ?>">
+                                            <?php foreach ($specialties[$service['slug']] as $specialty_id) : ?>
+                                                <li><a href="<?php echo esc_url(get_permalink($specialty_id)); ?>"><?php echo esc_html(get_the_title($specialty_id)); ?></a></li>
+                                            <?php endforeach; ?>
+                                        </ul>
+                                    <?php endif; ?>
                                 </div>
                                 <?php if ($post_id) : ?><a class="service-catalog__arrow" href="<?php echo esc_url($url); ?>" aria-label="<?php echo esc_attr(sprintf(__('View %s', 'woo-dev-studio'), $title)); ?>"><span aria-hidden="true">↗</span></a><?php endif; ?>
                             </article>

@@ -108,11 +108,7 @@ function wpds_project_field_defaults(?int $post_id = null): array
         'project_showcase_link' => 'Shop the collection',
         'project_brief_heading' => "A premium store with\npurpose in every detail.",
         'project_brief_copy' => 'The brand needed more than a beautiful storefront. It required a fast, flexible commerce platform that made complex product education effortless and gave its internal team room to grow.',
-        'project_results' => [
-            ['value' => '42', 'suffix' => '%', 'label' => 'increase in mobile conversion'],
-            ['value' => '1.3', 'suffix' => 's', 'label' => 'average storefront load time'],
-            ['value' => '28', 'suffix' => '%', 'label' => 'lift in average order value'],
-        ],
+        'project_results' => [],
         'project_challenge_lead' => 'Turn a tactile, editorial brand into a digital experience without sacrificing speed or clarity.',
         'project_challenge_copy' => 'The previous store made discovery difficult and hid the value behind each product. On mobile, long paths and an inflexible product system created friction at the moment customers were ready to buy.',
         'project_solution_lead' => 'A custom WooCommerce theme that balances storytelling with a focused path to purchase.',
@@ -206,7 +202,7 @@ add_action('acf/init', static function (): void {
             ['key' => 'field_project_story_tab', 'label' => __('Story & results', 'woo-dev-studio'), 'type' => 'tab'],
             $text('field_project_brief_heading', 'Brief heading', 'project_brief_heading', 'textarea'),
             $text('field_project_brief_copy', 'Brief copy', 'project_brief_copy', 'textarea'),
-            ['key' => 'field_project_results', 'label' => 'Results', 'name' => 'project_results', 'type' => 'repeater', 'layout' => 'table', 'button_label' => 'Add result', 'instructions' => 'Leave empty to use the three example results visible on the front end.', 'sub_fields' => [$text('field_project_result_value', 'Value', 'value'), $text('field_project_result_suffix', 'Suffix', 'suffix'), $text('field_project_result_label', 'Label', 'label')]],
+            ['key' => 'field_project_results', 'label' => 'Results', 'name' => 'project_results', 'type' => 'repeater', 'layout' => 'table', 'button_label' => 'Add result', 'instructions' => 'Enter measured results for this project. Leave empty to hide the results section.', 'sub_fields' => [$text('field_project_result_value', 'Value', 'value'), $text('field_project_result_suffix', 'Suffix', 'suffix'), $text('field_project_result_label', 'Label', 'label')]],
             $text('field_project_challenge_lead', 'Challenge lead', 'project_challenge_lead', 'textarea'),
             $text('field_project_challenge_copy', 'Challenge copy', 'project_challenge_copy', 'textarea'),
             $text('field_project_solution_lead', 'Solution lead', 'project_solution_lead', 'textarea'),
@@ -330,9 +326,8 @@ function wpds_render_project_details_metabox(WP_Post $post): void
     $result_lines = is_array($results) ? array_map(static fn(array $row): string => implode(' | ', [$row['value'] ?? '', $row['suffix'] ?? '', $row['label'] ?? '']), $results) : [];
     $deliverables = get_post_meta($post->ID, 'project_deliverables', true);
     $deliverable_lines = is_array($deliverables) ? array_column($deliverables, 'item') : [];
-    $default_results = array_map(static fn(array $row): string => implode(' | ', $row), wpds_project_field_defaults($post->ID)['project_results']);
     $default_deliverables = array_column(wpds_project_field_defaults($post->ID)['project_deliverables'], 'item');
-    echo '<tr><th scope="row"><label for="project_results">' . esc_html__('Results', 'woo-dev-studio') . '</label></th><td><textarea class="large-text" rows="4" id="project_results" name="wpds_project_results" placeholder="' . esc_attr(implode("\n", $default_results)) . '">' . esc_textarea(implode("\n", $result_lines)) . '</textarea><p class="description">' . esc_html__('One result per line: value | suffix | label. Leave empty to use the examples shown.', 'woo-dev-studio') . '</p></td></tr>';
+    echo '<tr><th scope="row"><label for="project_results">' . esc_html__('Results', 'woo-dev-studio') . '</label></th><td><textarea class="large-text" rows="4" id="project_results" name="wpds_project_results">' . esc_textarea(implode("\n", $result_lines)) . '</textarea><p class="description">' . esc_html__('One measured result per line: value | suffix | label. Leave empty to hide the results section.', 'woo-dev-studio') . '</p></td></tr>';
     echo '<tr><th scope="row"><label for="project_deliverables">' . esc_html__('Deliverables', 'woo-dev-studio') . '</label></th><td><textarea class="large-text" rows="6" id="project_deliverables" name="wpds_project_deliverables" placeholder="' . esc_attr(implode("\n", $default_deliverables)) . '">' . esc_textarea(implode("\n", $deliverable_lines)) . '</textarea><p class="description">' . esc_html__('One deliverable per line. Leave empty to use the examples shown.', 'woo-dev-studio') . '</p></td></tr>';
     echo '</tbody></table>';
 }

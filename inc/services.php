@@ -98,6 +98,23 @@ function wpds_service_catalog(): array
     ];
 }
 
+/** Specialist services and the commercial hubs they support. */
+function wpds_service_hubs(): array
+{
+    return [
+        'custom-wordpress-plugin-development' => 'custom-wordpress-development',
+        'woocommerce-checkout-plugin-development' => 'woocommerce-plugin-development',
+        'woocommerce-order-automation-plugins' => 'woocommerce-plugin-development',
+    ];
+}
+
+add_action('template_redirect', static function (): void {
+    // The catalog renders the complete service list on its main URL.
+    if (is_post_type_archive('service') && is_paged() && wp_safe_redirect(get_post_type_archive_link('service'), 301)) {
+        exit;
+    }
+}, 1);
+
 /** Resolve related services, published case studies, and technical guides by slug. */
 function wpds_service_resources(string $slug): array
 {
@@ -109,6 +126,7 @@ function wpds_service_resources(string $slug): array
         ],
         'woocommerce-customization' => [
             ['project', 'woocommerce-bulk-product-management'],
+            ['plugin', 'quick-manager'],
             ['post', 'custom-woocommerce-development-existing-stores'],
             ['service', 'woocommerce-development'],
         ],
@@ -119,11 +137,14 @@ function wpds_service_resources(string $slug): array
         ],
         'woocommerce-checkout-plugin-development' => [
             ['project', 'custom-shipping-api-integration'],
+            ['plugin', 'smart-checkout'],
+            ['plugin', 'checkout-rules'],
             ['post', 'custom-woocommerce-checkout-development'],
             ['service', 'woocommerce-plugin-development'],
         ],
         'woocommerce-order-automation-plugins' => [
             ['project', 'woocommerce-sms-notification-system'],
+            ['plugin', 'order-watch'],
             ['service', 'woocommerce-integrations'],
             ['service', 'woocommerce-plugin-development'],
         ],

@@ -63,8 +63,10 @@ get_header();
             <div class="project-enquiry__intro">
                 <p class="eyebrow"><span></span> Start a conversation</p>
                 <?php if ($scope) : ?>
-                    <h2 id="project-enquiry-title"><?php esc_html_e('Technical scope review', 'woo-dev-studio'); ?></h2>
-                    <p><?php echo esc_html(sprintf(__('Tell us what you want to check about %s. A URL and one concrete example are enough to start. We can then suggest what to review and what information we’ll need.', 'woo-dev-studio'), get_the_title($scope))); ?></p>
+                    <?php [$review_title, $review_description] = wpds_scope_review_details($scope->post_name); ?>
+                    <h2 id="project-enquiry-title"><?php echo esc_html($review_title); ?></h2>
+                    <p><?php echo esc_html($review_description); ?></p>
+                    <p><?php esc_html_e('We typically reply within two business days. This is the initial response window for your enquiry.', 'woo-dev-studio'); ?></p>
                 <?php else : ?>
                     <h2 id="project-enquiry-title">Give us the<br><em>full picture.</em></h2>
                     <p>Have a scope, requirements document or rough idea? All are welcome. We typically reply within two business days.</p>
@@ -95,7 +97,10 @@ get_header();
                     <div class="contact-form__field"><label for="contact-website">Website</label><input id="contact-website" name="contact_website" type="url" inputmode="url" placeholder="https://"></div>
                     <div class="contact-form__field"><label for="contact-project-type">What can we help with?</label><select id="contact-project-type" name="contact_project_type"><option value="">Choose a service</option><option>WooCommerce development</option><option>WordPress development</option><option>Custom theme or plugin</option><option>Integration</option><option>Maintenance and support</option><option>Something else</option></select></div>
                     <div class="contact-form__field"><label for="contact-budget">Indicative budget</label><select id="contact-budget" name="contact_budget"><option value="">Choose a range</option><option>€2,500–€5,000</option><option>€5,000–€10,000</option><option>€10,000–€25,000</option><option>€25,000+</option><option>Not sure yet</option></select></div>
-                    <div class="contact-form__field contact-form__field--wide"><label for="contact-message">Tell us about the project <span>*</span></label><textarea id="contact-message" name="contact_message" rows="6" placeholder="Goals, scope, timing and anything else we should know…" required></textarea></div>
+                    <div class="contact-form__field"><label for="contact-stack">Current platform or stack (optional)</label><input id="contact-stack" name="contact_stack" type="text" maxlength="180" placeholder="WooCommerce, Shopify, ERP…"></div>
+                    <div class="contact-form__field"><label for="contact-volume">Approximate monthly volume (optional)</label><input id="contact-volume" name="contact_volume" type="text" maxlength="180" placeholder="Visits or orders per month"></div>
+                    <div class="contact-form__field"><label for="contact-deadline">Target date (optional)</label><input id="contact-deadline" name="contact_deadline" type="text" maxlength="180" placeholder="Launch date or deadline"></div>
+                    <div class="contact-form__field contact-form__field--wide"><label for="contact-message">Main problem or goal <span>*</span></label><textarea id="contact-message" name="contact_message" rows="6" placeholder="What happens today, and what should change?" required></textarea></div>
                     <div class="contact-form__field contact-form__field--wide contact-form__upload"><label for="contact-attachment"><strong>Attach a brief</strong><span>PDF, DOC or DOCX · max 10 MB</span></label><input id="contact-attachment" name="contact_attachment" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></div>
                     <div class="contact-form__footer contact-form__field--wide">
                         <label class="contact-form__consent"><input type="checkbox" name="contact_consent" value="1" required><span>I agree that Woo Dev Studio may use these details to respond to my enquiry. <a href="<?php echo esc_url(get_privacy_policy_url() ?: home_url('/privacy-policy/')); ?>">Privacy policy</a>.</span></label>
