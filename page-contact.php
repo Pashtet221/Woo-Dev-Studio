@@ -11,6 +11,11 @@ if (!defined('ABSPATH')) {
 
 $status = isset($_GET['contact_status']) ? sanitize_key(wp_unslash($_GET['contact_status'])) : '';
 
+$plugin_slug = isset($_GET['studio_plugin']) && is_string($_GET['studio_plugin'])
+    ? sanitize_title(wp_unslash($_GET['studio_plugin']))
+    : '';
+$plugin = wpds_plugin_enquiry($plugin_slug);
+
 get_header();
 ?>
 <main id="main" class="site-main contact-page">
@@ -70,6 +75,10 @@ get_header();
                 <form class="contact-form" action="<?php echo esc_url(admin_url('admin-post.php')); ?>" method="post" enctype="multipart/form-data">
                     <input type="hidden" name="action" value="woo_dev_studio_contact">
                     <input type="hidden" name="form_started" value="<?php echo esc_attr(time()); ?>">
+                    <?php if ($plugin) : ?>
+                        <input type="hidden" name="studio_plugin" value="<?php echo esc_attr($plugin->post_name); ?>">
+                        <p class="contact-form__field--wide"><?php echo esc_html(sprintf(__('Plugin enquiry: %s', 'woo-dev-studio'), get_the_title($plugin))); ?></p>
+                    <?php endif; ?>
                     <?php wp_nonce_field('woo_dev_studio_contact', 'woo_dev_studio_contact_nonce'); ?>
                     <div class="contact-form__field"><label for="contact-name">Your name <span>*</span></label><input id="contact-name" name="contact_name" type="text" autocomplete="name" required></div>
                     <div class="contact-form__field"><label for="contact-email">Email address <span>*</span></label><input id="contact-email" name="contact_email" type="email" autocomplete="email" required></div>
