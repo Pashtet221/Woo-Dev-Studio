@@ -40,17 +40,17 @@ get_header();
             </div>
             <div class="contact-options__grid">
                 <a class="contact-channel contact-channel--primary" href="mailto:hello@woodevstudio.com">
-                    <span class="contact-channel__number">01</span>
+                    <span class="contact-icon contact-icon--mail" aria-hidden="true"></span>
                     <div><small>Best for direct enquiries</small><h3>Email</h3><p>hello@woodevstudio.com</p></div>
                     <span class="contact-channel__arrow" aria-hidden="true">↗</span>
                 </a>
                 <a class="contact-channel" href="#contact-form">
-                    <span class="contact-channel__number">02</span>
+                    <span class="contact-icon contact-icon--form" aria-hidden="true"></span>
                     <div><small>Best for project briefs</small><h3>Project form</h3><p>Share the useful details in one go.</p></div>
                     <span class="contact-channel__arrow" aria-hidden="true">↓</span>
                 </a>
                 <a class="contact-channel" href="https://www.linkedin.com/in/pavel-damut-142181288" target="_blank" rel="noopener noreferrer">
-                    <span class="contact-channel__number">03</span>
+                    <span class="contact-icon contact-icon--linkedin" aria-hidden="true"></span>
                     <div><small>Connect professionally</small><h3>LinkedIn</h3><p>Pavel Damut</p></div>
                     <span class="contact-channel__arrow" aria-hidden="true">↗</span>
                     <span class="screen-reader-text">Opens in a new tab</span>
@@ -62,6 +62,7 @@ get_header();
     <section id="contact-form" class="project-enquiry section" aria-labelledby="project-enquiry-title">
         <div class="container project-enquiry__grid">
             <div class="project-enquiry__intro">
+                <span class="contact-icon contact-icon--form project-enquiry__icon" aria-hidden="true"></span>
                 <p class="eyebrow"><span></span> Start a conversation</p>
                 <?php if ($scope) : ?>
                     <?php [$review_title, $review_description] = wpds_scope_review_details($scope->post_name); ?>
@@ -71,10 +72,13 @@ get_header();
                     <h2 id="project-enquiry-title">Give us the<br><em>full picture.</em></h2>
                     <p>Share a project brief, a link to a walkthrough, or a rough idea.</p>
                 <?php endif; ?>
-                <div class="project-enquiry__note"><strong>Prefer email?</strong><a href="mailto:hello@woodevstudio.com">hello@woodevstudio.com ↗</a></div>
+                <div class="project-enquiry__note">
+                    <span class="contact-icon contact-icon--mail" aria-hidden="true"></span>
+                    <div><strong>Prefer email?</strong><br><a href="mailto:hello@woodevstudio.com">hello@woodevstudio.com ↗</a></div>
+                </div>
             </div>
 
-            <div>
+            <div class="project-enquiry__form">
                 <?php if ($plugin) : ?>
                     <p><?php echo esc_html(sprintf(__('Plugin enquiry: %s', 'woo-dev-studio'), get_the_title($plugin))); ?></p>
                 <?php endif; ?>
