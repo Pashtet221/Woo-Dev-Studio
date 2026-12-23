@@ -27,6 +27,11 @@ If assumptions in the repository conflict with current WordPress data or Figma, 
 - Do not modify WordPress Core or third-party plugins unless explicitly requested.
 - Do not add WooCommerce unless the task explicitly requires ecommerce functionality.
 
+## GitHub delivery
+
+- When the user asks to push changes to GitHub without naming a branch, push the reviewed changes directly to `origin/main` with a normal fast-forward push.
+- Use the branch or pull request workflow when the user requests it. If GitHub blocks a direct push, report the exact restriction and preserve the commit.
+
 ## WordPress changes
 
 - Read the current object before updating it.
