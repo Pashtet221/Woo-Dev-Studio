@@ -16,10 +16,27 @@ foreach (get_posts([
 }
 
 $additional_services = $published_services;
+$service_count = 0;
 foreach ($service_groups as $group) {
+    $service_count += count($group['services']);
     foreach ($group['services'] as $service) {
         unset($additional_services[$service['slug']]);
     }
+}
+
+if ($additional_services) {
+    $specialist_services = [];
+    foreach (array_keys($additional_services) as $slug) {
+        $specialist_services[] = [
+            'slug' => $slug,
+            'number' => sprintf('%02d', ++$service_count),
+        ];
+    }
+    $service_groups[] = [
+        'id' => 'specialist-services',
+        'label' => __('Specialist services', 'woo-dev-studio'),
+        'services' => $specialist_services,
+    ];
 }
 ?>
 <main id="main" class="site-main services-archive">
@@ -38,11 +55,13 @@ foreach ($service_groups as $group) {
                 <h2 id="services-heading"><?php esc_html_e('Focused development services.', 'woo-dev-studio'); ?><br><em><?php esc_html_e('One technical partner.', 'woo-dev-studio'); ?></em></h2>
             </div>
 
-            <?php foreach ($service_groups as $group) : ?>
-                <section class="service-catalog__group" aria-labelledby="service-group-<?php echo esc_attr(strtolower($group['label'])); ?>">
+            <?php foreach ($service_groups as $group) :
+                $group_id = $group['id'] ?? 'service-group-' . strtolower($group['label']);
+            ?>
+                <section class="service-catalog__group" aria-labelledby="<?php echo esc_attr($group_id); ?>">
                     <header class="service-catalog__group-heading">
-                        <p id="service-group-<?php echo esc_attr(strtolower($group['label'])); ?>"><?php echo esc_html($group['label']); ?></p>
-                        <span><?php echo esc_html($group['description']); ?></span>
+                        <p id="<?php echo esc_attr($group_id); ?>"><?php echo esc_html($group['label']); ?></p>
+                        <?php if (!empty($group['description'])) : ?><span><?php echo esc_html($group['description']); ?></span><?php endif; ?>
                     </header>
                     <div class="service-catalog__list">
                         <?php foreach ($group['services'] as $service) :
@@ -61,7 +80,7 @@ foreach ($service_groups as $group) {
                                         <?php else : ?><?php echo esc_html($title); ?><?php endif; ?>
                                     </h3>
                                     <p><?php echo esc_html($summary); ?></p>
-                                    <ul><?php foreach ($service['capabilities'] as $capability) : ?><li><?php echo esc_html($capability); ?></li><?php endforeach; ?></ul>
+                                    <?php if (!empty($service['capabilities'])) : ?><ul><?php foreach ($service['capabilities'] as $capability) : ?><li><?php echo esc_html($capability); ?></li><?php endforeach; ?></ul><?php endif; ?>
                                 </div>
                                 <?php if ($post_id) : ?><a class="service-catalog__arrow" href="<?php echo esc_url($url); ?>" aria-label="<?php echo esc_attr(sprintf(__('View %s', 'woo-dev-studio'), $title)); ?>"><span aria-hidden="true">↗</span></a><?php endif; ?>
                             </article>
@@ -69,24 +88,6 @@ foreach ($service_groups as $group) {
                     </div>
                 </section>
             <?php endforeach; ?>
-
-            <?php if ($additional_services) : ?>
-                <section class="service-catalog__group" aria-labelledby="specialist-services">
-                    <header class="service-catalog__group-heading">
-                        <p id="specialist-services"><?php esc_html_e('Specialist services', 'woo-dev-studio'); ?></p>
-                    </header>
-                    <div class="service-catalog__list">
-                        <?php foreach ($additional_services as $post_id) : ?>
-                            <article class="service-catalog__item">
-                                <div>
-                                    <h3><a href="<?php echo esc_url(get_permalink($post_id)); ?>"><?php echo esc_html(get_the_title($post_id)); ?></a></h3>
-                                    <p><?php echo esc_html(wpds_service_field('service_card_summary', get_the_excerpt($post_id), $post_id)); ?></p>
-                                </div>
-                            </article>
-                        <?php endforeach; ?>
-                    </div>
-                </section>
-            <?php endif; ?>
         </div>
     </section>
 
