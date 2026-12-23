@@ -19,11 +19,11 @@ if ($legacy) {
 $image_url = is_array($card_image) ? ($card_image['sizes']['large'] ?? $card_image['url'] ?? '') : ($card_image ? wp_get_attachment_image_url((int) $card_image, 'large') : '');
 ?>
 <article class="project-card">
-    <a class="project-card__link" href="<?php echo esc_url($url); ?>">
+    <a class="project-card__link" href="<?php echo esc_url($url); ?>" aria-label="<?php echo esc_attr($title); ?>">
         <div class="project-card__visual <?php echo esc_attr($visual_class); ?>" role="img" aria-label="<?php echo esc_attr(sprintf(__('%s project preview', 'woo-dev-studio'), $title)); ?>">
             <?php if ($image_url) : ?><img src="<?php echo esc_url($image_url); ?>" alt=""><?php else : ?><div class="project-card__browser"><i></i><i></i><i></i><span><?php echo esc_html($title); ?></span></div><?php endif; ?>
         </div>
-        <div class="project-card__meta"><span><?php echo esc_html($category); ?></span><span><?php echo esc_html($service); ?></span></div>
+        <div class="project-card__meta"><span><?php echo esc_html($category); ?></span> <span><?php echo esc_html($service); ?></span></div>
         <h3><?php echo esc_html($title); ?></h3>
     </a>
 </article>

@@ -15,6 +15,7 @@ $plugin_slug = isset($_GET['studio_plugin']) && is_string($_GET['studio_plugin']
     ? sanitize_title(wp_unslash($_GET['studio_plugin']))
     : '';
 $plugin = wpds_plugin_enquiry($plugin_slug);
+$scope = wpds_contact_scope_service($_GET['scope_review'] ?? null);
 
 get_header();
 ?>
@@ -61,8 +62,13 @@ get_header();
         <div class="container project-enquiry__grid">
             <div class="project-enquiry__intro">
                 <p class="eyebrow"><span></span> Start a conversation</p>
-                <h2 id="project-enquiry-title">Give us the<br><em>full picture.</em></h2>
-                <p>Have a scope, requirements document or rough idea? All are welcome. We typically reply within two business days.</p>
+                <?php if ($scope) : ?>
+                    <h2 id="project-enquiry-title"><?php esc_html_e('Technical scope review', 'woo-dev-studio'); ?></h2>
+                    <p><?php echo esc_html(sprintf(__('Tell us what you want to check about %s. A URL and one concrete example are enough to start. We can then suggest what to review and what information we’ll need.', 'woo-dev-studio'), get_the_title($scope))); ?></p>
+                <?php else : ?>
+                    <h2 id="project-enquiry-title">Give us the<br><em>full picture.</em></h2>
+                    <p>Have a scope, requirements document or rough idea? All are welcome. We typically reply within two business days.</p>
+                <?php endif; ?>
                 <div class="project-enquiry__note"><strong>Prefer email?</strong><a href="mailto:hello@woodevstudio.com">hello@woodevstudio.com ↗</a></div>
             </div>
 
@@ -78,6 +84,9 @@ get_header();
                     <?php if ($plugin) : ?>
                         <input type="hidden" name="studio_plugin" value="<?php echo esc_attr($plugin->post_name); ?>">
                         <p class="contact-form__field--wide"><?php echo esc_html(sprintf(__('Plugin enquiry: %s', 'woo-dev-studio'), get_the_title($plugin))); ?></p>
+                    <?php endif; ?>
+                    <?php if ($scope) : ?>
+                        <input type="hidden" name="scope_review" value="<?php echo esc_attr($scope->post_name); ?>">
                     <?php endif; ?>
                     <?php wp_nonce_field('woo_dev_studio_contact', 'woo_dev_studio_contact_nonce'); ?>
                     <div class="contact-form__field"><label for="contact-name">Your name <span>*</span></label><input id="contact-name" name="contact_name" type="text" autocomplete="name" required></div>

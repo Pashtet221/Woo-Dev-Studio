@@ -64,7 +64,7 @@ bash scripts/wp sync-service-fields content/service-fields.json
 ```
 
 Update payloads use a top-level `fields` object. The sync command reads every
-service before writing, updates all eight services by slug, and verifies every
+service before writing, updates the services listed in the JSON file by slug, and verifies every
 returned value against the source file.
 
 ## Project fields without ACF Pro

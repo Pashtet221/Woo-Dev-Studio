@@ -52,6 +52,17 @@ add_action('template_redirect', static function (): void {
     }
 }, 1);
 
+/** Identify the published service requested through a technical scope review. */
+function wpds_contact_scope_service($value): ?WP_Post
+{
+    if (!is_string($value) || $value === '') {
+        return null;
+    }
+
+    $service = get_page_by_path(sanitize_title(wp_unslash($value)), OBJECT, ['service']);
+    return $service && $service->post_status === 'publish' && $service->post_password === '' ? $service : null;
+}
+
 /**
  * Process the public contact form and send it to the studio inbox.
  */
@@ -62,6 +73,10 @@ function woo_dev_studio_handle_contact_form(): void
         : '';
     $plugin = wpds_plugin_enquiry($plugin_slug);
     $redirect = wpds_contact_enquiry_url($plugin ? $plugin->post_name : '');
+    $scope = wpds_contact_scope_service($_POST['scope_review'] ?? null);
+    if ($scope) {
+        $redirect = add_query_arg('scope_review', $scope->post_name, $redirect);
+    }
 
     if (
         !isset($_POST['woo_dev_studio_contact_nonce'])
@@ -130,6 +145,7 @@ function woo_dev_studio_handle_contact_form(): void
         'Project type: ' . ($project_type ?: '—'),
         'Budget: ' . ($budget ?: '—'),
         ...($plugin ? ['Studio plugin: ' . wp_strip_all_tags(get_the_title($plugin))] : []),
+        ...($scope ? ['Technical scope review: ' . wp_strip_all_tags(get_the_title($scope))] : []),
         '',
         'Project details:',
         $message,

@@ -98,6 +98,85 @@ function wpds_service_catalog(): array
     ];
 }
 
+/** Resolve related services, published case studies, and technical guides by slug. */
+function wpds_service_resources(string $slug): array
+{
+    $resources = [
+        'woocommerce-development' => [
+            ['project', 'gelikon'],
+            ['post', 'custom-woocommerce-development-cost'],
+            ['service', 'woocommerce-customization'],
+        ],
+        'woocommerce-customization' => [
+            ['project', 'woocommerce-bulk-product-management'],
+            ['post', 'custom-woocommerce-development-existing-stores'],
+            ['service', 'woocommerce-development'],
+        ],
+        'woocommerce-plugin-development' => [
+            ['post', 'custom-wordpress-plugins-vs-off-the-shelf-plugins'],
+            ['service', 'woocommerce-checkout-plugin-development'],
+            ['service', 'woocommerce-order-automation-plugins'],
+        ],
+        'woocommerce-checkout-plugin-development' => [
+            ['project', 'custom-shipping-api-integration'],
+            ['post', 'custom-woocommerce-checkout-development'],
+            ['service', 'woocommerce-plugin-development'],
+        ],
+        'woocommerce-order-automation-plugins' => [
+            ['project', 'woocommerce-sms-notification-system'],
+            ['service', 'woocommerce-integrations'],
+            ['service', 'woocommerce-plugin-development'],
+        ],
+        'custom-wordpress-development' => [
+            ['service', 'custom-wordpress-plugin-development'],
+            ['plugin', 'acf-bulk-editor'],
+        ],
+        'custom-wordpress-plugin-development' => [
+            ['post', 'custom-wordpress-plugins-vs-off-the-shelf-plugins'],
+            ['service', 'custom-wordpress-development'],
+        ],
+        'woocommerce-integrations' => [
+            ['project', 'custom-shipping-api-integration'],
+            ['post', 'woocommerce-erp-crm-integration'],
+            ['service', 'woocommerce-order-automation-plugins'],
+        ],
+        'woocommerce-migration' => [
+            ['post', 'shopify-to-woocommerce-migration-checklist'],
+            ['post', 'migrating-to-woocommerce-without-losing-seo-traffic-or-order-history'],
+        ],
+        'woocommerce-performance-optimization' => [
+            ['project', 'gelikon'],
+            ['post', 'speed-up-large-woocommerce-store'],
+        ],
+        'woocommerce-maintenance-support' => [
+            ['post', 'safe-woocommerce-updates-maintenance-checklist'],
+            ['service', 'woocommerce-performance-optimization'],
+        ],
+    ];
+
+    $published = [];
+    foreach ($resources[$slug] ?? [] as [$type, $path]) {
+        $post = get_page_by_path($path, OBJECT, [$type]);
+        if ($post && $post->post_status === 'publish' && $post->post_password === '') {
+            $published[] = $post;
+        }
+    }
+
+    return $published;
+}
+
+add_filter('rank_math/frontend/title', static function ($title) {
+    return is_post_type_archive('service')
+        ? __('WordPress & WooCommerce Development Services | Woo Dev Studio', 'woo-dev-studio')
+        : $title;
+});
+
+add_filter('rank_math/frontend/description', static function ($description) {
+    return is_post_type_archive('service')
+        ? __('Explore custom WordPress and WooCommerce development, plugins, API integrations, store migrations, performance optimization, and ongoing support.', 'woo-dev-studio')
+        : $description;
+});
+
 /** Return a service field from ACF or its native post-meta fallback. */
 function wpds_service_field(string $name, $fallback = '', ?int $post_id = null)
 {

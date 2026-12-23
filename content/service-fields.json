@@ -2,18 +2,18 @@
   "woocommerce-development": {
     "meta": {
       "service_eyebrow": "Custom commerce engineering",
-      "service_lead": "Build a WooCommerce store around the way your business actually sells—not around the limits of a template.",
+      "service_lead": "Build a new WooCommerce store or replace an existing storefront when the catalog, checkout, and operations need a shared foundation.",
       "service_intro": "We design and engineer scalable storefronts, checkout journeys and operational workflows for ambitious ecommerce teams.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From store requirements to launch",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "Growing stores often inherit rigid themes, disconnected extensions and fragile customizations that slow releases and create friction for customers and staff.",
       "service_approach_copy": "We translate commercial and operational requirements into a focused technical architecture, then build the customer experience and commerce logic as one maintainable system.",
@@ -33,32 +33,28 @@
         {
           "title": "Operational tooling",
           "description": "Automations and admin workflows that reduce repetitive work for the team."
+        },
+        {
+          "title": "Commerce architecture and launch checklist",
+          "description": "Receive a source repository, a note covering the catalog and checkout decisions, and the checks used to approve launch."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Map the store",
+          "description": "Document product types, pricing, customer roles, fulfillment, and integrations."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Prototype key journeys",
+          "description": "Review catalog discovery, cart, checkout, and account behavior with representative products."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Build the platform",
+          "description": "Implement the storefront and commerce rules in staging, with the agreed integrations in place."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Validate and hand over",
+          "description": "Exercise purchase and refund journeys, confirm launch checks, and hand over the repository and operating notes."
         }
       ],
       "service_benefits": [
@@ -75,7 +71,6 @@
           "description": "Clean foundations make new markets, features and integrations easier to add."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "Can you build a completely custom WooCommerce store?",
@@ -92,29 +87,33 @@
         {
           "question": "What happens after launch?",
           "answer": "We can provide monitoring, maintenance and an ongoing development roadmap after handover."
+        },
+        {
+          "question": "Can you work on an existing store?",
+          "answer": "Yes. This service fits a storefront or platform rebuild that changes several core journeys together. For a targeted change to the same store, share the affected workflow so we can scope it as WooCommerce customization."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Scope your new WooCommerce store",
+      "service_cta_copy": "Share your product model and the workflows the new storefront needs to support.",
       "service_card_kicker": "Custom commerce engineering",
-      "service_card_summary": "Build a WooCommerce store around the way your business actually sells—not around the limits of a template."
+      "service_card_summary": "Custom WooCommerce storefronts and platform rebuilds for businesses that need control over catalog, checkout, and operations."
     }
   },
   "custom-wordpress-development": {
     "meta": {
       "service_eyebrow": "Bespoke WordPress platforms",
-      "service_lead": "A flexible WordPress website built for your content, your team and the next stage of the business.",
+      "service_lead": "Build or redesign a WordPress website around a custom theme, a structured content model, and a clear editorial workflow.",
       "service_intro": "We create custom themes, structured content systems and purpose-built functionality without page-builder debt.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From content audit to editor handover",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "Generic themes and unrestricted builders often produce inconsistent pages, slow frontends and an editing experience that becomes harder to govern over time.",
       "service_approach_copy": "We model the content first, turn the approved design into reusable components, and give editors deliberate controls while the theme protects layout and performance.",
@@ -134,32 +133,28 @@
         {
           "title": "Custom functionality",
           "description": "Focused features and integrations developed to fit the platform cleanly."
+        },
+        {
+          "title": "Theme source and editing guide",
+          "description": "Receive the theme repository, a map of content types and fields, and practical instructions for editors."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Audit content and templates",
+          "description": "Identify the content to keep, how editors use it, and which page types the theme needs."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Design the editing model",
+          "description": "Define content types, native blocks, and ACF fields where structured editing is useful."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Implement and migrate",
+          "description": "Build the agreed templates and rehearse content and URL mappings with representative pages."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Review with editors",
+          "description": "Validate the frontend and editorial journeys, then hand over the theme and editing guide."
         }
       ],
       "service_benefits": [
@@ -176,11 +171,10 @@
           "description": "A lean custom stack is easier to understand, test and extend."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "Do you use page builders?",
-          "answer": "No. We build a custom theme and use native WordPress and ACF controls where they improve the editing workflow."
+          "answer": "We use a custom theme and native WordPress editing tools. When ACF is useful, it defines the content fields and editing controls that feed the templates. The theme controls the frontend layout."
         },
         {
           "question": "Can you migrate content from our current site?",
@@ -193,29 +187,33 @@
         {
           "question": "Can you integrate third-party services?",
           "answer": "Yes. We can connect suitable CRM, forms, search, analytics and other business systems."
+        },
+        {
+          "question": "When should I choose custom plugin development?",
+          "answer": "Choose this service for a site, theme, or editing model. If the site layout can stay as it is and the task is a standalone feature or workflow, share that requirement with the Custom WordPress Plugin Development service."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Plan your WordPress site or redesign",
+      "service_cta_copy": "Share the pages, content types, and editorial tasks the new site needs to support.",
       "service_card_kicker": "Bespoke WordPress platforms",
-      "service_card_summary": "A flexible WordPress website built for your content, your team and the next stage of the business."
+      "service_card_summary": "Custom WordPress websites, theme rebuilds, and editor workflows for teams that need structured content and clear ownership."
     }
   },
   "woocommerce-plugin-development": {
     "meta": {
       "service_eyebrow": "Purpose-built WooCommerce extensions",
-      "service_lead": "Turn a unique commerce rule or workflow into a reliable plugin your store can depend on.",
+      "service_lead": "Build a reusable WooCommerce extension for a store rule or workflow that needs its own release, settings, and compatibility tests.",
       "service_intro": "We develop maintainable WooCommerce extensions for requirements that off-the-shelf plugins cannot solve cleanly.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From extension boundaries to an installable release",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "Stacking generic extensions to approximate a specific requirement creates conflicts, duplicated logic and an upgrade path nobody fully owns.",
       "service_approach_copy": "We define the business rules and edge cases, choose stable WooCommerce extension points, and build a focused plugin with clear admin controls and upgrade-safe code.",
@@ -235,32 +233,28 @@
         {
           "title": "Testing and handover",
           "description": "Critical workflows tested with concise technical and usage documentation."
+        },
+        {
+          "title": "Plugin source and compatibility notes",
+          "description": "Receive the plugin source, installation instructions, and the versions and scenarios covered by testing."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Define the extension boundaries",
+          "description": "Inventory current plugins and decide which commerce rules the new extension owns."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Choose WooCommerce extension points",
+          "description": "Map each rule to supported hooks, APIs, and data storage before building."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Test the installable plugin",
+          "description": "Check activation, settings, upgrade behavior, and interactions with the agreed store stack."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Deliver a release",
+          "description": "Hand over the release, source, and compatibility notes for the next update."
         }
       ],
       "service_benefits": [
@@ -277,7 +271,6 @@
           "description": "One focused codebase is easier to diagnose and evolve."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "What kinds of WooCommerce plugins do you build?",
@@ -294,29 +287,33 @@
         {
           "question": "Do you provide source code?",
           "answer": "Yes. Project deliverables and ownership terms are agreed before development begins."
+        },
+        {
+          "question": "Which plugin service should I choose?",
+          "answer": "Use this service for reusable WooCommerce functionality across catalog, pricing, accounts, or several workflows. For a rule limited to checkout, start with Checkout Plugin Development. For work triggered by order events, start with Order Automation Plugins."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Define your WooCommerce extension",
+      "service_cta_copy": "Describe the store rule, which plugins currently touch it, and how the extension will be maintained.",
       "service_card_kicker": "Purpose-built WooCommerce extensions",
-      "service_card_summary": "Turn a unique commerce rule or workflow into a reliable plugin your store can depend on."
+      "service_card_summary": "Maintainable WooCommerce extensions for custom store rules across pricing, accounts, catalog, and operations."
     }
   },
   "woocommerce-integrations": {
     "meta": {
       "service_eyebrow": "Connected commerce systems",
-      "service_lead": "Connect WooCommerce to the systems behind payments, fulfilment, customers and reporting.",
+      "service_lead": "Connect WooCommerce and another system with a defined owner for each data field and a recovery path when synchronization fails.",
       "service_intro": "We engineer observable, resilient integrations that keep data moving without turning operations into manual reconciliation.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From data contract to monitored sync",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "Unreliable syncs create duplicate records, stale stock, delayed orders and reporting gaps—while teams lack the visibility to identify what failed.",
       "service_approach_copy": "We map the source of truth, data contracts and failure modes, then implement secure API or webhook flows with logging, retries and operational controls.",
@@ -336,32 +333,28 @@
         {
           "title": "Operational documentation",
           "description": "Clear guidance for credentials, monitoring and common support scenarios."
+        },
+        {
+          "title": "Data contract and recovery runbook",
+          "description": "Receive the field and ownership map, integration code, and instructions for tracing and replaying failed transfers."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Map systems and ownership",
+          "description": "Agree which system owns customers, orders, stock, and each shared field."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Define transfer rules",
+          "description": "Specify triggers, authentication, rate limits, retries, and idempotency before wiring the endpoints."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Exercise real failure cases",
+          "description": "Use test payloads to check duplicate events, partial writes, timeouts, and reconciliation."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Hand over operations",
+          "description": "Document monitoring, alert ownership, and replay steps for the team running the sync."
         }
       ],
       "service_benefits": [
@@ -378,7 +371,6 @@
           "description": "Teams can understand integration status and act when attention is needed."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "Which systems can you integrate with WooCommerce?",
@@ -394,30 +386,30 @@
         },
         {
           "question": "Do integrations run in real time?",
-          "answer": "When appropriate. Some workflows use webhooks; others are safer as queued or scheduled synchronization."
+          "answer": "Realtime updates work when the source provides reliable webhooks and the receiving API has adequate capacity. Share the two systems and the delay your workflow can tolerate so we can decide where a queue or scheduled sync is appropriate."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Review your integration requirements",
+      "service_cta_copy": "Share the systems, the API documentation, and which records need to move in each direction.",
       "service_card_kicker": "Connected commerce systems",
-      "service_card_summary": "Connect WooCommerce to the systems behind payments, fulfilment, customers and reporting."
+      "service_card_summary": "WooCommerce API integrations for ERP, CRM, fulfillment, and payment platforms with defined data ownership and failure handling."
     }
   },
   "woocommerce-customization": {
     "meta": {
       "service_eyebrow": "Targeted store improvements",
-      "service_lead": "Remove friction from an established WooCommerce store without rebuilding what already works.",
+      "service_lead": "Improve a specific workflow in an existing WooCommerce store while retaining the platform, data, and parts of the site that already work.",
       "service_intro": "We improve customer journeys, admin workflows and technical foundations through carefully scoped, upgrade-safe changes.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From reproducible issue to controlled release",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "As a store evolves, quick fixes and extension overlap can make product discovery, checkout and administration inconsistent and difficult to change safely.",
       "service_approach_copy": "We audit the affected journey and code path, protect existing behavior with a clear plan, then implement the smallest durable change that solves the underlying problem.",
@@ -437,32 +429,28 @@
         {
           "title": "Release support",
           "description": "Changes tested in staging with rollout and rollback considerations."
+        },
+        {
+          "title": "Change inventory and regression checklist",
+          "description": "Receive a reviewed code change with its affected hooks or templates documented and the checks for adjacent store behavior."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Reproduce the friction",
+          "description": "Capture the exact journey, representative product or order, and expected behavior."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Trace the affected code",
+          "description": "Identify the active templates, hooks, and plugins before choosing a supported extension point."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Patch in staging",
+          "description": "Implement the smallest cohesive change and test nearby behavior with representative data."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Release the improvement",
+          "description": "Review the diff, run agreed smoke checks, and record how to roll back the patch."
         }
       ],
       "service_benefits": [
@@ -479,7 +467,6 @@
           "description": "Practical admin improvements save time on frequent store tasks."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "Can you improve one part of our store?",
@@ -496,29 +483,33 @@
         {
           "question": "Do you work on live stores?",
           "answer": "Changes are normally developed and tested in staging before a controlled production release."
+        },
+        {
+          "question": "Is this right for a complete redesign?",
+          "answer": "This service fits a scoped improvement to an existing store. If the catalog, storefront, and checkout need to be rebuilt together, bring those requirements to a WooCommerce development scope review."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Show us what needs to change",
+      "service_cta_copy": "Send the affected URL and an example of the current and desired behavior.",
       "service_card_kicker": "Targeted store improvements",
-      "service_card_summary": "Remove friction from an established WooCommerce store without rebuilding what already works."
+      "service_card_summary": "Target a concrete problem in a live WooCommerce store, from product discovery and account screens to operational workflows."
     }
   },
   "woocommerce-migration": {
     "meta": {
       "service_eyebrow": "Controlled ecommerce migration",
-      "service_lead": "Move to WooCommerce without losing the data, visibility and customer continuity your store depends on.",
+      "service_lead": "Move products, customers, orders, and store operations to WooCommerce with a rehearsed cutover and a plan for existing URLs.",
       "service_intro": "We plan and execute structured migrations from Shopify, OpenCart and other platforms with validation at every stage.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From mapping to a verified cutover",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "A migration touches product structures, customer accounts, orders, URLs and live operations. An incomplete mapping can create silent data loss and lasting SEO damage.",
       "service_approach_copy": "We inventory and map the source data, rehearse imports in staging, validate record counts and journeys, then coordinate a controlled cutover with redirects and rollback planning.",
@@ -538,32 +529,28 @@
         {
           "title": "Cutover and validation",
           "description": "Final delta import, launch checklist and post-migration reconciliation."
+        },
+        {
+          "title": "Migration map and cutover runbook",
+          "description": "Receive a field mapping, redirect inventory, reconciliation checklist, and the agreed steps for final import and rollback."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Audit and map",
+          "description": "Inventory exports, URLs, accounts, integrations, and data ownership before choosing what to migrate."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Rehearse the import",
+          "description": "Run a representative migration in staging and reconcile products, orders, refunds, and account cases."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Freeze and cut over",
+          "description": "Follow the agreed freeze or delta import sequence, with rollback conditions defined before switching traffic."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Verify redirects and orders",
+          "description": "Check priority URLs, checkout, and order totals against the agreed launch checklist."
         }
       ],
       "service_benefits": [
@@ -580,7 +567,6 @@
           "description": "Rehearsals and reconciliation expose mapping problems before cutover."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "Which platforms can you migrate from?",
@@ -588,38 +574,38 @@
         },
         {
           "question": "Can you migrate customer passwords?",
-          "answer": "It depends on the source platform and password format; where direct transfer is impossible, we plan a secure account activation flow."
+          "answer": "Some sources expose a compatible password hash. Share the source platform so we can check its format and test login on staging. If it cannot be transferred safely, we will plan an account activation or password reset flow."
         },
         {
           "question": "Will order history be preserved?",
-          "answer": "It can be, subject to source data quality and an agreed mapping to WooCommerce orders."
+          "answer": "Usually yes when the export includes order lines, taxes, refunds, and customer references. We inspect a sample export, map those fields, and reconcile sample and aggregate totals in the rehearsal."
         },
         {
           "question": "How is downtime minimized?",
           "answer": "We rehearse the migration, plan a content freeze or delta import, and keep the final cutover sequence tightly controlled."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Review your migration path",
+      "service_cta_copy": "Share your current platform, rough record counts, and any URLs or order data the move must preserve.",
       "service_card_kicker": "Controlled ecommerce migration",
-      "service_card_summary": "Move to WooCommerce without losing the data, visibility and customer continuity your store depends on."
+      "service_card_summary": "Move an existing store to WooCommerce with data mapping, rehearsal, redirects, and controlled cutover."
     }
   },
   "woocommerce-performance-optimization": {
     "meta": {
       "service_eyebrow": "Evidence-led performance work",
-      "service_lead": "Make a busy WooCommerce store faster where speed matters—to customers, staff and revenue.",
+      "service_lead": "Diagnose slow WooCommerce journeys with measurements from the storefront, database, and background jobs before changing the store.",
       "service_intro": "We diagnose the full request and background-processing lifecycle before changing code, configuration or infrastructure.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From baseline to a comparable retest",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "Slow stores rarely have one cause. Queries, extensions, uncached fragments, background jobs and third-party calls can combine into poor browsing and checkout performance.",
       "service_approach_copy": "We establish measurements, profile representative customer and admin journeys, prioritize verified bottlenecks and validate each improvement against the baseline.",
@@ -639,32 +625,28 @@
         {
           "title": "Results report",
           "description": "Before-and-after evidence, remaining constraints and monitoring guidance documented."
+        },
+        {
+          "title": "Baseline and change report",
+          "description": "Receive before-and-after measurements for the agreed journeys, with a record of query, cache, or code changes and remaining constraints."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Capture a baseline",
+          "description": "Measure agreed storefront and operational journeys with representative products and traffic conditions."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Triage bottlenecks",
+          "description": "Inspect slow queries, cache misses, plugin work, and Action Scheduler queues to rank likely causes."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Patch and test",
+          "description": "Make focused application or cache changes in staging and verify checkout and account behavior."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Recheck under comparable load",
+          "description": "Repeat the same measurements, record the differences, and agree what to monitor after release."
         }
       ],
       "service_benefits": [
@@ -681,7 +663,6 @@
           "description": "Measurements show which changes matter and where infrastructure limits remain."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "Can you guarantee a specific PageSpeed score?",
@@ -689,7 +670,7 @@
         },
         {
           "question": "Do we need a new host?",
-          "answer": "Not necessarily. We profile the application first and recommend infrastructure changes only when evidence supports them."
+          "answer": "Start with the slow URL or operation and a sample time when it occurs. We profile the application and compare hosting constraints against application bottlenecks before recommending a move."
         },
         {
           "question": "Can too many plugins slow WooCommerce down?",
@@ -700,27 +681,27 @@
           "answer": "Changes are tested against critical flows in staging and released with monitoring to minimize regression risk."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Review a slow store journey",
+      "service_cta_copy": "Send a slow URL or admin operation and say when it becomes a problem.",
       "service_card_kicker": "Evidence-led performance work",
-      "service_card_summary": "Make a busy WooCommerce store faster where speed matters—to customers, staff and revenue."
+      "service_card_summary": "Measure and fix WooCommerce bottlenecks across store journeys, database queries, caching, and scheduled jobs."
     }
   },
   "woocommerce-maintenance-support": {
     "meta": {
       "service_eyebrow": "Ongoing technical ownership",
-      "service_lead": "Keep your WooCommerce store stable, secure and moving forward with a development partner who knows the codebase.",
+      "service_lead": "Set up a repeatable support process for a live WooCommerce store, with clear coverage, tested updates, and an agreed route for incidents.",
       "service_intro": "We combine proactive maintenance, dependable issue response and planned improvements for established ecommerce teams.",
       "service_problem_heading": "Where stores get stuck",
       "service_approach_heading": "How we solve it",
       "service_deliverables_heading": "What we deliver",
-      "service_process_heading": "A controlled path from discovery to release",
+      "service_process_heading": "From technical onboarding to routine releases",
       "service_benefits_heading": "What the business gains",
       "service_projects_heading": "Relevant commerce work",
       "service_faq_heading": "Frequently asked questions",
       "service_primary_cta_label": "Discuss your project",
       "service_primary_cta_url": "/contact/",
-      "service_cta_label": "Start a conversation",
+      "service_cta_label": "Discuss the scope",
       "service_cta_url": "/contact/",
       "service_problem_copy": "Updates, integrations and changing business needs create continuous technical work. Reactive fixes alone allow risk and development debt to accumulate.",
       "service_approach_copy": "We establish the store baseline, agree priorities and response expectations, then manage updates and improvements through a visible, tested release process.",
@@ -740,32 +721,28 @@
         {
           "title": "Continuous improvement",
           "description": "A prioritized backlog turns recurring needs into planned development."
+        },
+        {
+          "title": "Maintenance runbook and release record",
+          "description": "Receive a store inventory, agreed escalation and rollback steps, and a record of updates and verification."
         }
       ],
       "service_process_steps": [
         {
-          "title": "Discover",
-          "description": "Align on goals, users, constraints, current systems and measurable success."
+          "title": "Onboard the store",
+          "description": "Inventory hosting, integrations, versions, backups, and business-critical journeys."
         },
         {
-          "title": "Define",
-          "description": "Turn requirements into a practical scope, architecture and delivery plan."
+          "title": "Agree support coverage",
+          "description": "Set owners, release windows, incident priorities, and escalation expectations."
         },
         {
-          "title": "Build",
-          "description": "Implement in focused increments with review and testing throughout."
+          "title": "Rehearse updates",
+          "description": "Apply changes in staging and verify agreed checkout, payment, and order flows."
         },
         {
-          "title": "Validate",
-          "description": "Check critical journeys, content, accessibility and operational behavior."
-        },
-        {
-          "title": "Release",
-          "description": "Deploy through a controlled launch process and verify production behavior."
-        },
-        {
-          "title": "Improve",
-          "description": "Use real feedback and data to prioritize the next valuable changes."
+          "title": "Operate and report",
+          "description": "Release during the agreed window, monitor key paths, and record follow-up work."
         }
       ],
       "service_benefits": [
@@ -782,7 +759,6 @@
           "description": "Improvements ship through a predictable process instead of a queue of workarounds."
         }
       ],
-      "service_related_projects": [],
       "service_faqs": [
         {
           "question": "What is included in maintenance?",
@@ -790,7 +766,7 @@
         },
         {
           "question": "Do you offer emergency support?",
-          "answer": "Response expectations and coverage windows are defined in the support agreement before work begins."
+          "answer": "We can review incident coverage during onboarding. Share the trading hours, critical flows, and response window you need so we can agree escalation and availability before support begins."
         },
         {
           "question": "Can you take over a store built by another developer?",
@@ -801,10 +777,345 @@
           "answer": "Updates and development work are normally validated in staging, then released through an agreed deployment process."
         }
       ],
-      "service_cta_heading": "Ready to move your store forward?",
-      "service_cta_copy": "Tell us what needs to change. We’ll help define the right technical next step.",
+      "service_cta_heading": "Review your support needs",
+      "service_cta_copy": "Share who maintains the store today and which updates or incidents are hardest for the team to handle.",
       "service_card_kicker": "Ongoing technical ownership",
-      "service_card_summary": "Keep your WooCommerce store stable, secure and moving forward with a development partner who knows the codebase."
+      "service_card_summary": "Ongoing WooCommerce maintenance with staged updates, monitoring, and support boundaries agreed upfront."
+    }
+  },
+  "custom-wordpress-plugin-development": {
+    "meta": {
+      "service_eyebrow": "WordPress functionality built to fit",
+      "service_lead": "Add a standalone WordPress capability, such as an editorial workflow, admin tool, or API endpoint, that can stay in place when the site theme changes.",
+      "service_intro": "We develop custom plugins for content platforms, editorial teams and businesses that need functionality beyond standard WordPress configuration.",
+      "service_primary_cta_label": "Discuss your WordPress plugin",
+      "service_primary_cta_url": "https://woodevstudio.com/contact/",
+      "service_problem_heading": "Your workflow has outgrown a collection of generic plugins",
+      "service_problem_copy": "Overlapping extensions, manual data entry and theme-bound business logic make a WordPress website difficult to operate and change. Your team needs a coherent feature rather than another partial workaround.",
+      "service_approach_heading": "Define the workflow, then build the smallest reliable plugin",
+      "service_approach_copy": "We review existing extensions before recommending custom code. Where a new plugin is justified, we define permissions, data structures and edge cases, then implement supported WordPress APIs, validated inputs and manageable administration screens.",
+      "service_deliverables_heading": "What the plugin engagement includes",
+      "service_process_heading": "From workflow review to a controlled release",
+      "service_benefits_heading": "What your team gains",
+      "service_projects_heading": "Related storefront engineering",
+      "service_faq_heading": "Frequently asked questions",
+      "service_cta_heading": "Define the workflow your plugin should own",
+      "service_cta_copy": "Share the current workaround, who uses it, and what the plugin needs to do independently of the theme.",
+      "service_cta_label": "Discuss the scope",
+      "service_cta_url": "/contact/",
+      "service_card_kicker": "WordPress functionality built to fit",
+      "service_card_summary": "Standalone WordPress plugins for editorial workflows, admin tools, APIs, and scheduled tasks.",
+      "service_deliverables": [
+        {
+          "title": "Workflow specification",
+          "description": "User roles, required behavior, data ownership and acceptance criteria documented before implementation."
+        },
+        {
+          "title": "Purpose-built plugin",
+          "description": "Namespaced functionality for editorial tools, custom data models, API endpoints or scheduled operations."
+        },
+        {
+          "title": "Usable administration",
+          "description": "Clear controls, validation, contextual feedback and capability checks for the people operating the feature."
+        },
+        {
+          "title": "Tests and documentation",
+          "description": "Critical paths, failure behavior, installation instructions and agreed source-code handover."
+        },
+        {
+          "title": "Plugin source and workflow specification",
+          "description": "Receive the source and installation instructions together with the agreed roles, data rules, and acceptance checks."
+        }
+      ],
+      "service_process_steps": [
+        {
+          "title": "Review",
+          "description": "Inspect the current WordPress installation, existing plugins and the workflow that needs to change."
+        },
+        {
+          "title": "Scope",
+          "description": "Define user journeys, permissions, data lifecycle and a focused release scope."
+        },
+        {
+          "title": "Implement",
+          "description": "Build the plugin in an isolated development environment with deliberate extension points."
+        },
+        {
+          "title": "Validate",
+          "description": "Test normal and invalid inputs, role boundaries, compatibility and relevant editor journeys."
+        },
+        {
+          "title": "Release",
+          "description": "Deploy through the agreed process and confirm behavior against acceptance criteria."
+        },
+        {
+          "title": "Maintain",
+          "description": "Document dependencies and agree update checks and future ownership."
+        }
+      ],
+      "service_benefits": [
+        {
+          "title": "A closer workflow fit",
+          "description": "Staff can work through one consistent process rather than coordinating several unrelated tools."
+        },
+        {
+          "title": "Theme-independent functionality",
+          "description": "Business behavior remains available when the visual presentation changes."
+        },
+        {
+          "title": "Clear technical ownership",
+          "description": "A focused codebase and documentation make future changes easier to evaluate."
+        }
+      ],
+      "service_faqs": [
+        {
+          "question": "When is a custom plugin better than an existing extension?",
+          "answer": "When maintained extensions do not satisfy the required behavior, or combining them introduces unacceptable complexity. We compare configuration, extension and custom development before choosing."
+        },
+        {
+          "question": "Can you extend an existing plugin?",
+          "answer": "Yes, when it provides supported hooks or APIs. We avoid direct edits to vendor files and assess compatibility with its release cycle."
+        },
+        {
+          "question": "Can the plugin include custom APIs and admin tools?",
+          "answer": "Yes. The scope can include authenticated endpoints, permissions, settings, custom records and scheduled jobs with appropriate validation."
+        },
+        {
+          "question": "Will you guarantee compatibility with all future updates?",
+          "answer": "No. We use documented APIs and test the agreed versions; future WordPress and third-party updates still require maintenance."
+        },
+        {
+          "question": "What do you need to estimate the work?",
+          "answer": "A description of the current and desired behavior, user roles, examples, existing extensions and any external API documentation."
+        },
+        {
+          "question": "Can you build the site or theme as part of this?",
+          "answer": "A plugin engagement focuses on functionality that can live independently of the theme. If you also need new page templates or a redesign, include that in a Custom WordPress Development scope review."
+        }
+      ]
+    }
+  },
+  "woocommerce-checkout-plugin-development": {
+    "meta": {
+      "service_eyebrow": "Checkout rules implemented deliberately",
+      "service_lead": "Add a specific rule to the purchase flow, such as conditional fields, server-side validation, payment eligibility, or delivery selection.",
+      "service_intro": "We build focused WooCommerce checkout extensions for established stores, including conditional data collection, payment eligibility and delivery requirements.",
+      "service_primary_cta_label": "Plan your checkout extension",
+      "service_primary_cta_url": "https://woodevstudio.com/contact/",
+      "service_problem_heading": "A standard checkout cannot express your purchase requirements",
+      "service_problem_copy": "Generic field editors can change a form while leaving payment, order data and operational rules unresolved. Conflicting snippets and browser-only validation can create inconsistent totals or incomplete orders.",
+      "service_approach_heading": "Engineer the complete order journey",
+      "service_approach_copy": "We map the rule from cart through checkout, payment callbacks and order administration. Custom logic uses supported extension points for the checkout architecture in your store, with server-side validation and a tested failure path.",
+      "service_deliverables_heading": "What the plugin engagement includes",
+      "service_process_heading": "From workflow review to a controlled release",
+      "service_benefits_heading": "What your team gains",
+      "service_projects_heading": "Related storefront engineering",
+      "service_faq_heading": "Frequently asked questions",
+      "service_cta_heading": "Plan your checkout extension",
+      "service_cta_copy": "Send an example cart and the rule that determines what the buyer should see or be allowed to do.",
+      "service_cta_label": "Discuss the scope",
+      "service_cta_url": "/contact/",
+      "service_card_kicker": "Checkout rules implemented deliberately",
+      "service_card_summary": "Custom WooCommerce checkout extensions for fields, validation, delivery, and payment eligibility.",
+      "service_deliverables": [
+        {
+          "title": "Checkout rule specification",
+          "description": "Conditions, required fields, payment and shipping eligibility, and edge cases defined."
+        },
+        {
+          "title": "Custom checkout extension",
+          "description": "A maintainable plugin for agreed fields, validation, notices and purchasing constraints."
+        },
+        {
+          "title": "Order data handling",
+          "description": "Necessary data stored and displayed consistently for staff, emails and agreed integration payloads."
+        },
+        {
+          "title": "Regression checks",
+          "description": "Guest and account checkout, representative carts, gateway callbacks and recovery scenarios verified."
+        },
+        {
+          "title": "Checkout acceptance matrix",
+          "description": "Receive the extension source and the agreed cart, customer, shipping, and payment combinations used to test the rule."
+        }
+      ],
+      "service_process_steps": [
+        {
+          "title": "Map the purchase",
+          "description": "Review products, customers, shipping, gateways and the current checkout architecture."
+        },
+        {
+          "title": "Define rules",
+          "description": "Document conditions, authoritative server checks and required downstream order data."
+        },
+        {
+          "title": "Build the extension",
+          "description": "Implement the scoped plugin for the agreed block or classic checkout."
+        },
+        {
+          "title": "Test end to end",
+          "description": "Exercise successful orders, invalid input, declines, duplicate submissions and external-service failures."
+        },
+        {
+          "title": "Deploy carefully",
+          "description": "Release in the agreed window with a recovery plan and post-release checks."
+        },
+        {
+          "title": "Monitor and refine",
+          "description": "Review reported errors and maintain compatibility as the checkout stack evolves."
+        }
+      ],
+      "service_benefits": [
+        {
+          "title": "Consistent order information",
+          "description": "Required details are validated and retained for fulfillment and customer support."
+        },
+        {
+          "title": "Less customer confusion",
+          "description": "Fields and messages explain the steps relevant to the purchase."
+        },
+        {
+          "title": "Maintainable checkout logic",
+          "description": "Rules are isolated from theme presentation and documented for future updates."
+        }
+      ],
+      "service_faqs": [
+        {
+          "question": "Do you support Checkout Blocks?",
+          "answer": "We scope the implementation against the actual checkout architecture. Block checkout and classic shortcode checkout have different extension mechanisms; compatibility must be confirmed."
+        },
+        {
+          "question": "Can payment or shipping methods depend on cart contents?",
+          "answer": "Yes, where the gateway and shipping integrations permit it. We enforce important eligibility rules on the server and test representative combinations."
+        },
+        {
+          "question": "Can you add company or delivery fields?",
+          "answer": "Yes. We define when a field is required, how it is validated and where the value must appear after order creation."
+        },
+        {
+          "question": "Will the plugin guarantee higher conversion?",
+          "answer": "No. We aim to remove defined friction and support required workflows. Conversion changes require measurement and depend on traffic, products and other factors."
+        },
+        {
+          "question": "Can it be tested without charging real customers?",
+          "answer": "Development uses isolated staging and supported gateway test modes. Any controlled live payment verification is arranged separately with the merchant."
+        },
+        {
+          "question": "Where does checkout work end?",
+          "answer": "Checkout scope covers decisions made during the purchase flow and the data saved with the order. For actions triggered later by order creation or status changes, share the event and desired action with the Order Automation service."
+        }
+      ],
+      "service_related_projects": [
+        73
+      ]
+    }
+  },
+  "woocommerce-order-automation-plugins": {
+    "meta": {
+      "service_eyebrow": "Operational workflows without repetitive steps",
+      "service_lead": "Automate work that starts after an order event, including fulfillment handoffs, admin actions, exports, and status notifications.",
+      "service_intro": "We build WooCommerce plugins that coordinate internal order actions, fulfillment handoffs and background processing around the way your team operates.",
+      "service_primary_cta_label": "Discuss your order workflow",
+      "service_primary_cta_url": "https://woodevstudio.com/contact/",
+      "service_problem_heading": "Manual order handling does not scale with the store",
+      "service_problem_copy": "Copying order data, preparing exports and repeating status changes takes time and invites mistakes. A collection of unmonitored automation rules can be just as fragile when jobs fail or run twice.",
+      "service_approach_heading": "Automate a defined lifecycle with visible recovery",
+      "service_approach_copy": "We map order states, data ownership and operational exceptions before implementing background jobs. The plugin includes permission checks, appropriate deduplication, controlled retries and actionable feedback instead of hiding failures.",
+      "service_deliverables_heading": "What the plugin engagement includes",
+      "service_process_heading": "From workflow review to a controlled release",
+      "service_benefits_heading": "What your team gains",
+      "service_projects_heading": "Related storefront engineering",
+      "service_faq_heading": "Frequently asked questions",
+      "service_cta_heading": "Map the order task you want to automate",
+      "service_cta_copy": "Describe the order event, the action it should trigger, and what the team should do when it fails.",
+      "service_cta_label": "Discuss the scope",
+      "service_cta_url": "/contact/",
+      "service_card_kicker": "Operational workflows without repetitive steps",
+      "service_card_summary": "Custom WooCommerce plugins that automate order handling, fulfillment handoffs, exports, and notifications.",
+      "service_deliverables": [
+        {
+          "title": "Order workflow map",
+          "description": "Triggers, states, permissions and exceptions agreed with the operational team."
+        },
+        {
+          "title": "Automation plugin",
+          "description": "Scoped order actions, batch processing, exports or fulfillment handoffs isolated from the theme."
+        },
+        {
+          "title": "Background processing",
+          "description": "Bounded jobs with explicit retry policy, duplicate-event handling and operational status."
+        },
+        {
+          "title": "Recovery and handover",
+          "description": "Failure visibility, authorized replay, reconciliation guidance and technical documentation."
+        },
+        {
+          "title": "Order event map and recovery notes",
+          "description": "Receive the plugin source with a record of what triggers each action, how duplicates are handled, and how operators retry a failed job."
+        }
+      ],
+      "service_process_steps": [
+        {
+          "title": "Observe operations",
+          "description": "Review how staff handle orders and identify the repetitive steps worth automating."
+        },
+        {
+          "title": "Model the lifecycle",
+          "description": "Define triggers, eligible statuses, authoritative records and behavior for refunds or cancellations."
+        },
+        {
+          "title": "Develop the plugin",
+          "description": "Implement jobs, administration controls and the agreed system interfaces."
+        },
+        {
+          "title": "Exercise failures",
+          "description": "Test repeated events, timeouts, changed order data, permissions and queue processing."
+        },
+        {
+          "title": "Roll out gradually",
+          "description": "Enable the workflow for an agreed scope and compare results with the existing process."
+        },
+        {
+          "title": "Maintain visibility",
+          "description": "Review queue age, failures and operational feedback as requirements change."
+        }
+      ],
+      "service_benefits": [
+        {
+          "title": "Less repetitive administration",
+          "description": "Routine tasks become a documented process instead of repeated manual steps."
+        },
+        {
+          "title": "More traceable exceptions",
+          "description": "Staff can identify failed work and follow an agreed recovery procedure."
+        },
+        {
+          "title": "Controlled integration behavior",
+          "description": "Duplicate events and temporary outages are handled deliberately rather than ignored."
+        }
+      ],
+      "service_faqs": [
+        {
+          "question": "What order tasks can be automated?",
+          "answer": "Examples include internal actions, order exports, fulfillment handoffs, status notifications and scheduled batches. Feasibility depends on the current store and connected systems."
+        },
+        {
+          "question": "Can the plugin connect to an ERP or CRM?",
+          "answer": "Yes, subject to the available APIs and data requirements. Wider multi-system synchronization is scoped with our WooCommerce integrations service."
+        },
+        {
+          "question": "What happens when an external service is unavailable?",
+          "answer": "We define timeouts, bounded retries, failed-job visibility and recovery. Non-critical synchronization normally runs outside the customer checkout request."
+        },
+        {
+          "question": "Can automation duplicate orders or notifications?",
+          "answer": "Duplicate events are a known integration risk. We design stable operation identifiers and deduplication appropriate to the destination, then test replay behavior."
+        },
+        {
+          "question": "Can it work with subscriptions or custom statuses?",
+          "answer": "Usually yes when the extension exposes the required order or renewal events. Share the extension name, the exact status transition, and a sample order so we can confirm the trigger and add it to the acceptance tests."
+        }
+      ]
     }
   }
 }
